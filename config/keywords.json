@@ -41,6 +41,13 @@
       "minPrice": null,
       "maxPrice": 70000,
       "enabled": true
+    },
+    {
+      "id": "24474f62",
+      "keyword": "허그파파 맥스",
+      "minPrice": null,
+      "maxPrice": null,
+      "enabled": true
     }
   ]
 }
