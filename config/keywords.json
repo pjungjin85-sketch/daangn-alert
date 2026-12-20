@@ -48,6 +48,13 @@
       "minPrice": null,
       "maxPrice": null,
       "enabled": true
+    },
+    {
+      "id": "9be4dd5f",
+      "keyword": "씽킹펜",
+      "minPrice": null,
+      "maxPrice": null,
+      "enabled": true
     }
   ]
 }
